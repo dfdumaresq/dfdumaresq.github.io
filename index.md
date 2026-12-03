@@ -30,14 +30,22 @@ These projects sit alongside my technical work and reflect a long‑running inte
 
 ## Selected projects
 
+### TriageGuard
+
+An emergency-department triage tool that gives staff an initial suggestion, while clinicians make every decision.
+
+- Focus: Pairing fixed clinical rules with an AI model that runs locally, so every suggestion can be traced and reviewed.
+- Role: Founder and lead developer. Built the triage workflow, the clinician review screens, and a log of every suggestion and decision that can't be quietly changed.
+- Status: Early-stage and not approved for clinical use. All testing uses made-up patient cases.
+- Links: [triageguard.ca](https://TriageGuard.ca/)
+
 ### AI Fingerprint
 
-A project exploring ways to identify and verify AI-generated behavior and artifacts to support governance and accountability in multi‑agent AI ecosystems.
+Keeps a record of which AI model, and which version, helped make a decision, so AI-assisted work can be reviewed later.
 
-- Focus: AI agent fingerprinting to mitigate Sybil attacks and detect model substitution in deployed agents.
-- Role: Project Lead and Architect for an immutable registry (Ethereum/Solidity) for AI agent identity and provenance.
-- Links: [GitHub repo](https://github.com/dfdumaresq/Fingerprint)
-
+- Focus: Checking that a model is approved before it runs, recording which model made each suggestion, and spotting when a model starts behaving differently.
+- Role: Project lead and architect. Model IDs are stored on a public test blockchain (Ethereum Sepolia), so any later change shows up.
+- Links: [Project overview](https://github.com/dfdumaresq/AI-Fingerprint)
 
 ### Virtues AI
 
