@@ -37,7 +37,7 @@ An emergency-department triage tool that gives staff an initial suggestion, whil
 - Focus: Pairing fixed clinical rules with an AI model that runs locally, so every suggestion can be traced and reviewed.
 - Role: Founder and lead developer. Built the triage workflow, the clinician review screens, and a log of every suggestion and decision that can't be quietly changed.
 - Status: Early-stage and not approved for clinical use. All testing uses made-up patient cases.
-- Links: [triageguard.ca](https://TriageGuard.ca/)
+- Links: [TriageGuard.ca](https://TriageGuard.ca/)
 
 ### AI Fingerprint
 
